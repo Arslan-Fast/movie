@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Details</title>
+    <link rel="stylesheet" href="style2.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+</head>
+<body>
+<div id="movie-page">
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="poster-column">
+                <img id="poster" class="poster" />
+                <button class="download-btn" id="btn1">
+                    <i class="fa-solid fa-download"></i>
+                    Download
+                </button>
+                <div id="genres" class="tags"></div>
+            </div>
+            <div class="movie-info" >
+                <h1 id="title"></h1>
+                <div class="year-genres">
+                    <span id="year"></span>
+                    <br /><br />
+                    <span id="genreText"></span>
+                </div>
+                <div class="quality-list" id="qualityList"></div>
+                <button class="subtitle-btn" id="btn">
+                    <i class="fa-solid fa-closed-captioning"></i>
+                    Download Subtitles
+                </button>
+                <div class="stats">
+                    <div class="stat" >
+                        <i class="fa-solid fa-heart" style="color: red;"></i>
+                        <span id="likes"></span>
+                    </div>
+                    <div class="stat">
+                        <i class="fa-brands fa-imdb" style="color: orange;"></i>
+                        <span id="imdb"></span>
+                    </div>
+                </div>
+            </div>
+            <aside class="similar">
+                <h2>Similar Movies</h2>
+                <div id="suggestions" class="similar-grid"></div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="content-section">
+        <div class="container content-grid">
+            <div>
+                <h2>Plot Summary</h2>
+                <p id="description"></p>
+
+                <!-- TECH SPECS -->
+                <div class="tech-section">
+                    <h2>Tech Specs</h2>
+                    <div id="torrentTabs" class="torrent-tabs"></div>
+                    <div id="torrentInfo" class="torrent-info"></div>
+                </div>
+            </div>
+            <aside>
+                <div class="cast-box" >
+                    <h2>Top Cast</h2>
+                    <div id="cast"></div>
+                </div>
+            </aside>
+        </div>
+    </section>
+</div>
+<script src="movie.js"></script>
+</body>
+</html>

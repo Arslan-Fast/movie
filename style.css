@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #121212;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  background: #0d0d0d;
+  padding: 15px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.logo span {
+  font-size: 18px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #6ac045;
+}
+
+.quick-search {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  background: #1f1f1f;
+  color: #fff;
+}
+
+/* MOVIES */
+.movies {
+  padding: 30px 0;
+}
+
+.movies h2 {
+  text-align: center;
+  color: #6ac045;
+  margin-bottom: 20px;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.pagination span {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 3px;
+  background: #1f1f1f;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.pagination span:hover {
+  background: #6ac045;
+}
+
+.pagination .active {
+  background: #6ac045;
+}
+
+/* GRID */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 55px;
+}
+
+/* CARD */
+.movie-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.movie-card img:hover {
+  transform: scale(1.05);
+}
+
+/* TEXT */
+.movie-card p {
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.year {
+  color: gray;
+  font-size: 13px;
+}
+
+/* RATING OVERLAY */
+.rating {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0,0,0,0.9);
+  opacity: 0;
+  transition: 0.4s;
+
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  height: 388px;
+  border-radius: 7px;
+}
+
+.movie-card:hover .rating {
+  opacity: 1;
+}
+
+.rating small {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+.movie-card .rating a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background-color: #6ac045;
+  font-weight: bold;
+  font-size: large;
+  width: 125px;
+  height: 40px;
+  border-color: #6ac045;
+  border-radius: 10%;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* SEARCH SECTION */
+.search-section {
+  padding: 30px 0;
+  background: #111;
+}
+
+/* TOP ROW */
+.search-top {
+  width: 80%;
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.search-field {
+  flex: 1;
+  
+}
+
+.search-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #aaa;
+}
+
+.search-field input {
+  width: 100%;
+  padding: 12px;
+  background: #1f1f1f;
+  border: none;
+  color: #fff;
+  border-radius: 5%;
+}
+
+/* BUTTON */
+.search-btn {
+  height: 42px;
+  padding: 0 25px;
+  background: #6ac045;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: large;
+  cursor: pointer;
+  border-radius: 10%;
+}
+
+.search-btn:hover {
+  background: #5ab53b;
+}
+
+/* FILTERS */
+.filters {
+  
+  width: 80%;
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  
+}
+
+.filter {
+  flex: 1;
+  min-width: 150px;
+}
+
+.filter label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.filter select:hover, option:hover {
+  background: #5ab53b;
+  cursor: pointer;
+  color: #000;
+  font-weight: bold;
+}
+
+.filter select {
+  width: 100%;
+  padding: 10px;
+  background: #1f1f1f;
+  border: none;
+  color: #fff;
+  border-radius: 10%;
+}
+
+.container1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

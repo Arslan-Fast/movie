@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GTS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav">
+    <div class="logo"><a href="index.html" style="color: #6ac045;;">GTS<span>MX</span></a></div>
+
+    <div class="nav-right">
+      <input type="text" placeholder="Quick search" class="quick-search">
+      <a href="index.html">Home</a>
+      <a href="4k.html" >4K</a>
+      <a href="Browse.html" class="active">Browse Movies</a>
+    </div>
+  </div>
+</header>
+
+<!-- SEARCH SECTION -->
+<section class="search-section">
+  <div class="container">
+    <div class="container1">
+    <!-- TOP ROW -->
+    <div class="search-top">
+      <div class="search-field">
+        <label>Search Term:</label>
+        <input type="text" id="search-text" />
+      </div>
+
+      <button class="search-btn">Search</button>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+      <div class="filter">
+        <label>Quality:</label>
+        <select id="quality">
+          <option value="all">All</option>
+          <option value="480p">480p</option>
+          <option value="720p">720p</option>
+          <option value="1080p">1080p</option>
+          <option value="1080p.x265">1080p.x265</option>
+          <option value="2160p">2160p</option>
+          <option value="3D">3D</option>
+        </select>
+      </div>
+
+      <div class="filter">
+        <label>Genre:</label>
+        <select id="genre">
+          <option value="all">All</option>
+          <option value="action">Action</option>
+          <option value="adventure">Adventure</option>
+          <option value="animation">Animation</option>
+          <option value="biography">Biography</option>
+          <option value="comedy">Comedy</option>
+          <option value="crime">Crime</option>
+          <option value="documentary">Documentary</option>
+          <option value="drama">Drama</option>
+          <option value="family">Family</option>
+          <option value="fantasy">Fantasy</option>
+          <option value="film-noir">Film-Noir</option>
+          <option value="game-show">Game-Show</option>
+          <option value="history">History</option>
+          <option value="horror">Horror</option>
+          <option value="music">Music</option>
+          <option value="musical">Musical</option>
+          <option value="mystery">Mystery</option>
+          <option value="news">News</option>
+          <option value="reality-tv">Reality-TV</option>
+          <option value="romance">Romance</option>
+          <option value="sci-fi">Sci-Fi</option>
+          <option value="sport">Sport</option>
+          <option value="talk-show">Talk-Show</option>
+          <option value="thriller">Thriller</option>
+          <option value="war">War</option>
+          <option value="western">Western</option>
+        </select>
+      </div>
+
+      <div class="filter">
+        <label>Rating:</label>
+        <select id="rating">
+          <option value="0">All</option>
+          <option value="9">9+</option>
+          <option value="8">8+</option>
+          <option value="7">7+</option>
+          <option value="6">6+</option>
+          <option value="5">5+</option>
+          <option value="4">4+</option>
+          <option value="3">3+</option>
+          <option value="2">2+</option>
+          <option value="1">1+</option>
+        </select>
+      </div>
+
+      <div class="filter">
+        <label>Order By:</label>
+        <select id="order_by">
+          <option value="Latest">Latest</option>
+          <option value="oldest">Oldest</option>
+          <option value="year">Year</option>
+          <option value="rating">IMDb Rating</option>
+          <option value="like_count">YTS Likes</option>
+          <option value="title">Alphabetical</option>
+          <option value="download_count">Downloads</option>
+        </select>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- MOVIES -->
+<section class="movies">
+  <div class="container">
+
+    <h2>GTS Movies</h2>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <span id="pr">« Prev</span>
+      <div id="pages"></div>
+      <span id="ne">Next »</span>
+    </div>
+
+    <!-- GRID -->
+    <div class="movie-grid"></div>
+
+  </div>
+</section>
+
+<script src="app.js"></script>
+<script src="appBrowse.js"></script>
+</body>
+</html>

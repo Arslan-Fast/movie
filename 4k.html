@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GTS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav">
+    
+    <div class="logo">
+      <a href="index.html" style="color: #6ac045; text-decoration:none;">
+        GTS<span>MX</span>
+      </a>
+    </div>
+
+    <div class="nav-right">
+      <input type="text" placeholder="Quick search" class="quick-search">
+      <a href="index.html" >Home</a>
+      <a href="4k.html" class="active">4K</a>
+      <a href="Browse.html">Browse Movies</a>
+    </div>
+
+  </div>
+</header>
+
+<!-- MOVIES -->
+<section class="movies">
+  <div class="container">
+
+    <h2>GTS Movies</h2>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <span id="pr">« Prev</span>
+      <div id="pages"></div>
+      <span id="ne">Next »</span>
+    </div>
+
+    <!-- GRID -->
+    <div class="movie-grid"></div>
+
+  </div>
+</section>
+
+<script src="app.js"></script>
+<script src="4k.js"></script>
+</body>
+</html>
